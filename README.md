@@ -1,7 +1,14 @@
-## Hi there 👋
+<h1>Hi, I'm Carlos! <br/><a href="https://www.linkedin.com/in/carlos-mullins-52a8481b0/">IT Support Professional</a>
 
-<!--
-**treymullins29-eng/treymullins29-eng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h2>👨‍💻 Information Assurance Projects:</h2>
+
+- <b>Building a Malware Analysis Sandbox </b>
+  - [Github access link here](https://github.com/joshmadakor1/Algorithms-Practice)
+
+<h2>📺 Popular YouTube Videos</h2>
+
+- [How to get into Cybersecurity Starting From Zero](https://www.youtube.com/watch?v=a83ASGn_V_s)
+
 
 Here are some ideas to get you started:
 
