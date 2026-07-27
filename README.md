@@ -2,8 +2,8 @@
 
 <h2>👨‍💻 Information Assurance Projects:</h2>
 
-- <b>Building a Malware Analysis Sandbox </b>
-  - [Github access link here](https://github.com/joshmadakor1/Algorithms-Practice)
+- <b>Malware Analysis Sandbox </b>
+  - [Building a Malware Analysis Sandbox](https://github.com/treymullins29-eng/Building-a-Malware-Analysis-Sandbox)
 
 <h2>📺 Popular YouTube Videos</h2>
 
