@@ -4,10 +4,12 @@
 
 - <b>Static Malware Analysis Sandbox </b>
   - [Static Malware Analysis Sandbox](https://github.com/cmullins99/Static-Malware-Analysis-Sandbox)
+<!-- - <b>Dynamic Malware Analysis Sandbox </b>
+  - [Dynamic Malware Analysis Sandbox]()
 - <b> Phishing Email Detector </b>
   - [Phishing Email Detector](https://github.com/cmullins99/Phishing-Email-Detector)
 - <b> Network Traffic Analyzer </b>
-  - [Network Traffic Analyzer](https://github.com/cmullins99/Network-Traffic-Analyzer)
+  - [Network Traffic Analyzer](https://github.com/cmullins99/Network-Traffic-Analyzer) -->
 
 <h2>📺 Helpful Cyber/Tech YouTube Links </h2>
 
@@ -18,6 +20,6 @@
 - [Darknet Diaries](https://www.youtube.com/@JackRhysider)
 
 Updates:
-- 🔭 I’m currently working on a AI powered Malware Analysis Sandbox.
+- 🔭 I’m currently working on building sandboxes used for both static and dynamic malware analysis.
 
 
