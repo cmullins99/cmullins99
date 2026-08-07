@@ -2,8 +2,8 @@
 
 <h2>👨‍💻 Information Assurance Projects:</h2>
 
-- <b>Malware Analysis Sandbox </b>
-  - [Building a Malware Analysis Sandbox](https://github.com/treymullins29-eng/Building-a-Malware-Analysis-Sandbox)
+- <b>Static Malware Analysis Sandbox </b>
+  - [Building a Malware Analysis Sandbox](https://github.com/cmullins99/Static-Malware-Analysis-Sandbox)
 - <b> Phishing Email Detector </b>
   - [Phishing Email Detector](https://github.com/cmullins99/Phishing-Email-Detector)
 - <b> Network Traffic Analyzer </b>
