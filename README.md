@@ -4,9 +4,9 @@
 
 - <b>Static Malware Analysis Sandbox </b>
   - [Static Malware Analysis Sandbox](https://github.com/cmullins99/Static-Malware-Analysis-Sandbox)
-<!-- - <b>Dynamic Malware Analysis Sandbox </b>
-  - [Dynamic Malware Analysis Sandbox]()
-- <b> Phishing Email Detector </b>
+- <b>Dynamic Malware Analysis Sandbox </b>
+  - [Dynamic Malware Analysis Sandbox](https://github.com/cmullins99/Dynamic-Malware-Analysis-Sandbox)
+<!-- - <b> Phishing Email Detector </b>
   - [Phishing Email Detector](https://github.com/cmullins99/Phishing-Email-Detector)
 - <b> Network Traffic Analyzer </b>
   - [Network Traffic Analyzer](https://github.com/cmullins99/Network-Traffic-Analyzer) -->
