@@ -1,6 +1,6 @@
-<h1>Hi, I'm Carlos! </br> <a href="https://www.linkedin.com/in/carlos-mullins-52a8481b0/">IT Support Professional</a>
+<h1>Hi, I'm Carlos! </br> <a href="https://www.linkedin.com/in/carlos-mullins-52a8481b0/">IT Professional</a>
 
-<h2>👨‍💻 Information Assurance Projects:</h2>
+<h2>👨‍💻 Cyber Projects:</h2>
 
 - <b>Static Malware Analysis Sandbox </b>
   - [Static Malware Analysis Sandbox](https://github.com/cmullins99/Static-Malware-Analysis-Sandbox)
@@ -20,6 +20,6 @@
 - [Darknet Diaries](https://www.youtube.com/@JackRhysider)
 
 Updates:
-- 🔭 I’m currently working on building sandboxes used for both static and dynamic malware analysis.
+- 🔭 I’m currently working on efficiently building sandboxes used for both static and dynamic malware analysis.
 
 
