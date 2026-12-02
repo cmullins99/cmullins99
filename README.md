@@ -1,25 +1,50 @@
-<h1>Hi, I'm Carlos! </br> <a href="https://www.linkedin.com/in/carlos-mullins-52a8481b0/"> Cyber/IT Professional</a>
+# Hi, I'm Carlos\! 👋
 
-<h2>👨‍💻 Cyber Projects:</h2>
+### Cybersecurity | IT Professional
 
-- <b>Static Malware Analysis Sandbox </b>
-  - [Static Malware Analysis Sandbox](https://github.com/cmullins99/Static-Malware-Analysis-Sandbox)
-- <b>Dynamic Malware Analysis Sandbox </b>
-  - [Dynamic Malware Analysis Sandbox](https://github.com/cmullins99/Dynamic-Malware-Analysis-Sandbox)
-<!-- - <b> Phishing Email Detector </b>
-  - [Phishing Email Detector](https://github.com/cmullins99/Phishing-Email-Detector)
-- <b> Network Traffic Analyzer </b>
-  - [Network Traffic Analyzer](https://github.com/cmullins99/Network-Traffic-Analyzer) -->
+I'm an IT and cybersecurity professional passionate about cybersecurity research, malware analysis, and hands-on security projects. I enjoy building practical lab environments, exploring security tools, and continuously expanding my technical knowledge.
 
-<h2>📺 Helpful Cyber/Tech YouTube Links </h2>
+🔗 [**Connect with me on LinkedIn**](<https://www.linkedin.com/in/carlos-mullins-52a8481b0/>)
 
-- [Professor Messer](https://www.youtube.com/@professormesser)
-- [Josh Madakor](https://www.youtube.com/@JoshMadakor)
-- [Symone B. Tech](https://www.youtube.com/@symonebeez)
-- [Cyberwire Podcast](https://www.youtube.com/watch?v=5ZgRxl36QSE&list=PL7JW9Q3mhniRi171QwPwnWzLEsB8pkGLJ&pp=0gcJCfMCOCosWNin)
-- [Darknet Diaries](https://www.youtube.com/@JackRhysider)
+---
 
-Updates:
-- 🔭 I’m currently working on efficiently building sandboxes used for both static and dynamic malware analysis.
+## 👨‍💻 Cybersecurity Projects
 
+A collection of hands-on cybersecurity projects focused on malware analysis and security research.
+
+### Malware Analysis Sandbox
+
+An overview of malware analysis environments, tools, and resources.
+
+- [**Malware Analysis Sandbox**](<https://github.com/cmullins99/Malware-Analysis-Sandbox>) – Main project repository.
+  - [**Static Malware Analysis Sandbox**](https://github.com/cmullins99/Malware-Analysis-Sandbox/blob/main/Static-Analysis-Lab.md) – Resources and environment for examining malware without executing it.
+  - [**Dynamic Malware Analysis Sandbox**](https://github.com/cmullins99/Malware-Analysis-Sandbox/blob/main/Dynamic-Analysis-Lab.md) – Resources and environment for observing malware behavior in a controlled setting.
+
+<!-- \## 🚧 Upcoming Projects \- \*\*\[Phishing Email Detector\](https://github.com/cmullins99/Phishing-Email-Detector)\*\* – Machine learning-based tool for identifying potentially malicious emails through content and metadata analysis. \- \*\*\[Network Traffic Analyzer\](https://github.com/cmullins99/Network-Traffic-Analyzer)\*\* – Python-based network monitoring tool for packet capture, traffic analysis, and anomaly detection. --\>
+-->
+---
+
+## 📚 Cybersecurity & IT Learning Resources
+
+Some of my favorite educational resources for staying up to date with cybersecurity, IT, and industry trends.
+
+| Resource | Focus |
+| --- | --- |
+| [Professor Messer](<https://www.youtube.com/@professormesser>) | IT certifications and foundational knowledge |
+| [Josh Madakor](<https://www.youtube.com/@JoshMadakor>) | Cybersecurity careers, labs, and certifications |
+| [Symone B. Tech](<https://www.youtube.com/@symonebeez>) | IT and cybersecurity education |
+| [CyberWire Podcast](<https://www.youtube.com/watch?v=5ZgRxl36QSE&list=PL7JW9Q3mhniRi171QwPwnWzLEsB8pkGLJ>) | Cybersecurity news and industry developments |
+| [Darknet Diaries](<https://www.youtube.com/@JackRhysider>) | Real-world cybersecurity stories and investigations |
+
+---
+
+## 🚀 What I'm Currently Working On
+
+- 🔬 Building and improving isolated environments for static and dynamic malware analysis.
+- 🛠️ Expanding my hands-on cybersecurity and IT experience.
+- 📖 Continuously learning new tools, techniques, and technologies in the cybersecurity field.
+
+---
+
+_Thanks for stopping by\! Feel free to explore my repositories and connect with me on LinkedIn._ :::
 
