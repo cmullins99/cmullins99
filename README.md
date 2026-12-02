@@ -1,4 +1,4 @@
-<h1>Hi, I'm Carlos! </br> <a href="https://www.linkedin.com/in/carlos-mullins-52a8481b0/">IT Professional</a>
+<h1>Hi, I'm Carlos! </br> <a href="https://www.linkedin.com/in/carlos-mullins-52a8481b0/"> Cyber/IT Professional</a>
 
 <h2>👨‍💻 Cyber Projects:</h2>
 
