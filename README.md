@@ -20,8 +20,11 @@ An overview of malware analysis environments, tools, and resources.
   - [**Static Malware Analysis Sandbox**](https://github.com/cmullins99/Malware-Analysis-Sandbox/blob/main/Static-Analysis-Lab.md) – Resources and environment for examining malware without executing it.
   - [**Dynamic Malware Analysis Sandbox**](https://github.com/cmullins99/Malware-Analysis-Sandbox/blob/main/Dynamic-Analysis-Lab.md) – Resources and environment for observing malware behavior in a controlled setting.
 
-<!-- \## 🚧 Upcoming Projects \- \*\*\[Phishing Email Detector\](https://github.com/cmullins99/Phishing-Email-Detector)\*\* – Machine learning-based tool for identifying potentially malicious emails through content and metadata analysis. \- \*\*\[Network Traffic Analyzer\](https://github.com/cmullins99/Network-Traffic-Analyzer)\*\* – Python-based network monitoring tool for packet capture, traffic analysis, and anomaly detection. --\>
--->
+## 🚧 Upcoming Projects
+  - [AI-Powered Log Analyzer](https://github.com/cmullins99/AI-Powered_Log_Analyzer) - A python program that automatically scans a log file, flags suspicious activity, and passes it to an AI to generate a security report.
+  - [Network Traffic Analyzer](https://github.com/cmullins99/Network-Traffic-Analyzer) - Python-based network monitoring tool for packet capture, traffic analysis, and anomaly detection.
+  - [Phishing Email Detector](https://github.com/cmullins99/Phishing-Email-Detector) - Machine learning-based tool for identifying potentially malicious emails through content and metadata analysis.
+
 ---
 
 ## 📚 Cybersecurity & IT Learning Resources
