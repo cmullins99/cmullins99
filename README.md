@@ -17,8 +17,8 @@ A collection of hands-on cybersecurity projects focused on malware analysis and 
 An overview of malware analysis environments, tools, and resources.
 
 - [**Malware Analysis Sandbox**](<https://github.com/cmullins99/Malware-Analysis-Sandbox>) – Main project repository.
-  - [**Static Malware Analysis Sandbox**](https://github.com/cmullins99/Malware-Analysis-Sandbox/blob/main/Static-Analysis-Lab.md) – Resources and environment for examining malware without executing it.
-  - [**Dynamic Malware Analysis Sandbox**](https://github.com/cmullins99/Malware-Analysis-Sandbox/blob/main/Dynamic-Analysis-Lab.md) – Resources and environment for observing malware behavior in a controlled setting.
+  - [**Static Malware Analysis**](https://github.com/cmullins99/Malware-Analysis-Sandbox/blob/main/Static-Analysis-Lab.md) – Resources and environment for examining malware without executing it.
+  - [**Dynamic Malware Analysis**](https://github.com/cmullins99/Malware-Analysis-Sandbox/blob/main/Dynamic-Analysis-Lab.md) – Resources and environment for observing malware behavior in a controlled setting.
 
 ## 🚧 Upcoming Projects
   - [AI-Powered Log Analyzer](https://github.com/cmullins99/AI-Powered_Log_Analyzer) - A python program that automatically scans a log file, flags suspicious activity, and passes it to an AI to generate a security report.
